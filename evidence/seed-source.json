@@ -1,0 +1,20 @@
+{
+  "source": "Демонстрационная SQLite-база работы «Рыбные места» (СР-1, выпуск 28.10.2026)",
+  "source_sha256": "46e0b7b7b3ab39dee69edd3d7b69cbf0ee65472b72cfc4a525b27cfeb8ee3d1f",
+  "sqlite_open_mode": "read-only",
+  "sqlite_integrity_check": "ok",
+  "sqlite_foreign_key_violations": 0,
+  "postgresql_comparison": "Все 45 строк совпали по всем полям. Значения времени сравнивались в UTC.",
+  "table_counts": {
+    "app_user": 3,
+    "waterbody": 3,
+    "spot": 5,
+    "spot_title_history": 6,
+    "trip": 5,
+    "trip_stop": 7,
+    "species": 3,
+    "bait_group": 3,
+    "bait": 4,
+    "capture": 6
+  }
+}

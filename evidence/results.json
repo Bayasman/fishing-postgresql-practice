@@ -1,0 +1,268 @@
+{
+  "postgresql_version": "18.7",
+  "table_counts": {
+    "app_user": 3,
+    "waterbody": 3,
+    "spot": 5,
+    "spot_title_history": 6,
+    "trip": 5,
+    "trip_stop": 7,
+    "species": 3,
+    "bait_group": 3,
+    "bait": 4,
+    "capture": 6
+  },
+  "cte": [
+    {
+      "waterbody_id": 1,
+      "waterbody": "Кама",
+      "visits": 3,
+      "caught_fish": 3,
+      "weighed_fish": 2,
+      "known_weight_g": 1500
+    },
+    {
+      "waterbody_id": 2,
+      "waterbody": "Лесное озеро",
+      "visits": 2,
+      "caught_fish": 2,
+      "weighed_fish": 1,
+      "known_weight_g": 800
+    },
+    {
+      "waterbody_id": 3,
+      "waterbody": "Южный пруд",
+      "visits": 1,
+      "caught_fish": 1,
+      "weighed_fish": 1,
+      "known_weight_g": 150
+    }
+  ],
+  "journal": [
+    {
+      "trip_id": 5,
+      "stop_no": 1,
+      "arrived_at": "2026-09-30T05:00:00.000Z",
+      "angler": "Олег",
+      "waterbody_id": 1,
+      "waterbody": "Кама",
+      "spot_title": "Старый причал",
+      "caught_fish": 0,
+      "weighed_fish": 0,
+      "known_weight_g": null
+    },
+    {
+      "trip_id": 1,
+      "stop_no": 1,
+      "arrived_at": "2026-10-10T05:00:00.000Z",
+      "angler": "Баясман",
+      "waterbody_id": 1,
+      "waterbody": "Кама",
+      "spot_title": "Старый причал",
+      "caught_fish": 2,
+      "weighed_fish": 1,
+      "known_weight_g": 300
+    },
+    {
+      "trip_id": 3,
+      "stop_no": 1,
+      "arrived_at": "2026-10-10T06:00:00.000Z",
+      "angler": "Анна",
+      "waterbody_id": 3,
+      "waterbody": "Южный пруд",
+      "spot_title": "Камыши",
+      "caught_fish": 1,
+      "weighed_fish": 1,
+      "known_weight_g": 150
+    },
+    {
+      "trip_id": 1,
+      "stop_no": 2,
+      "arrived_at": "2026-10-10T07:00:00.000Z",
+      "angler": "Баясман",
+      "waterbody_id": 2,
+      "waterbody": "Лесное озеро",
+      "spot_title": "Тихая заводь",
+      "caught_fish": 0,
+      "weighed_fish": 0,
+      "known_weight_g": null
+    },
+    {
+      "trip_id": 1,
+      "stop_no": 3,
+      "arrived_at": "2026-10-10T08:30:00.000Z",
+      "angler": "Баясман",
+      "waterbody_id": 1,
+      "waterbody": "Кама",
+      "spot_title": "Старый причал",
+      "caught_fish": 1,
+      "weighed_fish": 1,
+      "known_weight_g": 1200
+    },
+    {
+      "trip_id": 2,
+      "stop_no": 1,
+      "arrived_at": "2026-10-12T06:00:00.000Z",
+      "angler": "Баясман",
+      "waterbody_id": 1,
+      "waterbody": "Кама",
+      "spot_title": "Поворот реки",
+      "caught_fish": 0,
+      "weighed_fish": 0,
+      "known_weight_g": null
+    },
+    {
+      "trip_id": 4,
+      "stop_no": 1,
+      "arrived_at": "2026-10-20T05:00:00.000Z",
+      "angler": "Баясман",
+      "waterbody_id": 2,
+      "waterbody": "Лесное озеро",
+      "spot_title": "Тихая заводь",
+      "caught_fish": 2,
+      "weighed_fish": 1,
+      "known_weight_g": 800
+    }
+  ],
+  "windows": [
+    {
+      "waterbody_id": 1,
+      "waterbody": "Кама",
+      "trip_id": 1,
+      "stop_no": 1,
+      "arrived_at": "2026-10-10T05:00:00.000Z",
+      "caught_fish": 2,
+      "visit_number": 1,
+      "cumulative_fish": 2
+    },
+    {
+      "waterbody_id": 1,
+      "waterbody": "Кама",
+      "trip_id": 1,
+      "stop_no": 3,
+      "arrived_at": "2026-10-10T08:30:00.000Z",
+      "caught_fish": 1,
+      "visit_number": 2,
+      "cumulative_fish": 3
+    },
+    {
+      "waterbody_id": 1,
+      "waterbody": "Кама",
+      "trip_id": 2,
+      "stop_no": 1,
+      "arrived_at": "2026-10-12T06:00:00.000Z",
+      "caught_fish": 0,
+      "visit_number": 3,
+      "cumulative_fish": 3
+    },
+    {
+      "waterbody_id": 2,
+      "waterbody": "Лесное озеро",
+      "trip_id": 1,
+      "stop_no": 2,
+      "arrived_at": "2026-10-10T07:00:00.000Z",
+      "caught_fish": 0,
+      "visit_number": 1,
+      "cumulative_fish": 0
+    },
+    {
+      "waterbody_id": 2,
+      "waterbody": "Лесное озеро",
+      "trip_id": 4,
+      "stop_no": 1,
+      "arrived_at": "2026-10-20T05:00:00.000Z",
+      "caught_fish": 2,
+      "visit_number": 2,
+      "cumulative_fish": 2
+    },
+    {
+      "waterbody_id": 3,
+      "waterbody": "Южный пруд",
+      "trip_id": 3,
+      "stop_no": 1,
+      "arrived_at": "2026-10-10T06:00:00.000Z",
+      "caught_fish": 1,
+      "visit_number": 1,
+      "cumulative_fish": 1
+    }
+  ],
+  "warehouse": {
+    "totals": {
+      "captures": 6,
+      "weighed": 4,
+      "known_weight_g": 2450,
+      "unknown_species": 1,
+      "unknown_bait": 1,
+      "unknown_weight": 2
+    },
+    "by_waterbody": [
+      {
+        "waterbody_id": 1,
+        "waterbody": "Кама",
+        "caught_fish": 3,
+        "weighed_fish": 2,
+        "known_weight_g": 1500
+      },
+      {
+        "waterbody_id": 2,
+        "waterbody": "Лесное озеро",
+        "caught_fish": 2,
+        "weighed_fish": 1,
+        "known_weight_g": 800
+      },
+      {
+        "waterbody_id": 3,
+        "waterbody": "Южный пруд",
+        "caught_fish": 1,
+        "weighed_fish": 1,
+        "known_weight_g": 150
+      }
+    ]
+  },
+  "checks": "Ограничения, повторная загрузка и сверка фактов: OK",
+  "benchmark": {
+    "visits": 220007,
+    "repeats": 5,
+    "equivalent_results": true,
+    "index_bytes": 8929280,
+    "variants": [
+      {
+        "variant": "A. Без индекса",
+        "times_ms": [
+          4.504,
+          4.62,
+          4.536,
+          4.546,
+          4.753
+        ],
+        "median_ms": 4.546,
+        "scan": "Seq Scan",
+        "index_condition": null,
+        "observed_rows": 6,
+        "removed_by_filter": 220001,
+        "heap_fetches": null,
+        "shared_hit_blocks": 1621,
+        "shared_read_blocks": 0
+      },
+      {
+        "variant": "B. Индекс с включёнными полями",
+        "times_ms": [
+          0.028,
+          0.033,
+          0.024,
+          0.024,
+          0.023
+        ],
+        "median_ms": 0.024,
+        "scan": "Bitmap Heap Scan + Bitmap Index Scan",
+        "index_condition": "((arrived_at >= '2026-10-01 00:00:00+00'::timestamp with time zone) AND (arrived_at < '2026-11-01 00:00:00+00'::timestamp with time zone))",
+        "observed_rows": 6,
+        "removed_by_filter": 0,
+        "heap_fetches": null,
+        "shared_hit_blocks": 7,
+        "shared_read_blocks": 0
+      }
+    ],
+    "rollback_ok": true
+  }
+}

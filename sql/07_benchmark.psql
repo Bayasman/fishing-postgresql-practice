@@ -1,0 +1,28 @@
+\set ON_ERROR_STOP on
+SET TIME ZONE 'UTC';
+BEGIN;
+\ir 06_benchmark_fixture.sql
+SELECT count(*) AS load_visits FROM fishing.trip_stop;
+
+\echo 'A. Без индекса'
+CREATE TEMP TABLE baseline AS
+SELECT * FROM fishing.waterbody_october_yield;
+EXPLAIN (ANALYZE, BUFFERS, TIMING OFF)
+SELECT * FROM fishing.waterbody_october_yield ORDER BY visits DESC, waterbody_id;
+
+\echo 'B. С индексом даты посещения'
+\ir 08_performance_index.sql
+EXPLAIN (ANALYZE, BUFFERS, TIMING OFF)
+SELECT * FROM fishing.waterbody_october_yield ORDER BY visits DESC, waterbody_id;
+DO $$
+BEGIN
+    IF EXISTS (
+        (SELECT * FROM baseline EXCEPT SELECT * FROM fishing.waterbody_october_yield)
+        UNION ALL
+        (SELECT * FROM fishing.waterbody_october_yield EXCEPT SELECT * FROM baseline)
+    ) THEN
+        RAISE EXCEPTION 'Индекс изменил результат запроса';
+    END IF;
+END;
+$$;
+ROLLBACK;
